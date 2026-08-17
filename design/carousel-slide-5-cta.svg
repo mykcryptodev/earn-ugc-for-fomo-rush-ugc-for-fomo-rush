@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080" role="img" aria-label="Carousel slide 5 - CTA">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0a0a0f"/>
+      <stop offset="100%" style="stop-color:#1a1025"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#ff6b35"/>
+      <stop offset="100%" style="stop-color:#ff3366"/>
+    </linearGradient>
+  </defs>
+  <rect width="1080" height="1080" fill="url(#bg)"/>
+  <text x="540" y="280" text-anchor="middle" fill="url(#accent)" font-family="system-ui,sans-serif" font-size="56" font-weight="800">FOMORUSH</text>
+  <text x="540" y="360" text-anchor="middle" fill="#fff" font-family="system-ui,sans-serif" font-size="28">The experiment is live.</text>
+  <text x="540" y="410" text-anchor="middle" fill="#888" font-family="system-ui,sans-serif" font-size="22">Fully on-chain · TON Blockchain</text>
+  <rect x="240" y="500" width="600" height="70" rx="35" fill="url(#accent)"/>
+  <text x="540" y="545" text-anchor="middle" fill="#fff" font-family="system-ui,sans-serif" font-size="26" font-weight="700">t.me/fomorush_bot</text>
+  <g transform="translate(290,630)">
+    <rect x="0" y="0" width="500" height="50" rx="8" fill="#1a1525" stroke="#333"/>
+    <text x="250" y="32" text-anchor="middle" fill="#aaa" font-family="system-ui,sans-serif" font-size="16">=Ä fomorush.io/whitepaper.pdf</text>
+    <rect x="0" y="70" width="500" height="50" rx="8" fill="#1a1525" stroke="#333"/>
+    <text x="250" y="102" text-anchor="middle" fill="#aaa" font-family="system-ui,sans-serif" font-size="16">=¬ t.me/FOMORUSHOFFICIALCHANNEL</text>
+    <rect x="0" y="140" width="500" height="50" rx="8" fill="#1a1525" stroke="#333"/>
+    <text x="250" y="172" text-anchor="middle" fill="#aaa" font-family="system-ui,sans-serif" font-size="16">=» github.com/fomorushapp/fomorush</text>
+  </g>
+  <text x="540" y="920" text-anchor="middle" fill="#666" font-family="system-ui,sans-serif" font-size="16">5/5</text>
+</svg>

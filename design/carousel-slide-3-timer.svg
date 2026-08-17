@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080" role="img" aria-label="Carousel slide 3 - Timer">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0a0a0f"/>
+      <stop offset="100%" style="stop-color:#1a1025"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#ff6b35"/>
+      <stop offset="100%" style="stop-color:#ff3366"/>
+    </linearGradient>
+  </defs>
+  <rect width="1080" height="1080" fill="url(#bg)"/>
+  <text x="540" y="180" text-anchor="middle" fill="url(#accent)" font-family="system-ui,sans-serif" font-size="28" font-weight="700">STEP 2</text>
+  <text x="540" y="260" text-anchor="middle" fill="#fff" font-family="system-ui,sans-serif" font-size="48" font-weight="800">BEAT THE CLOCK</text>
+  <text x="540" y="320" text-anchor="middle" fill="#888" font-family="system-ui,sans-serif" font-size="20">Timer shrinks over the round</text>
+  <g transform="translate(190,400)">
+    <rect x="0" y="0" width="700" height="70" rx="8" fill="#1a1525"/>
+    <rect x="0" y="0" width="700" height="70" rx="8" fill="url(#accent)" opacity="0.3"/>
+    <text x="20" y="45" fill="#fff" font-family="system-ui,sans-serif" font-size="24" font-weight="600">24 hours</text>
+    <text x="680" y="45" text-anchor="end" fill="#888" font-family="system-ui,sans-serif" font-size="16">Start</text>
+    <rect x="0" y="90" width="700" height="70" rx="8" fill="#1a1525"/>
+    <rect x="0" y="90" width="350" height="70" rx="8" fill="url(#accent)" opacity="0.5"/>
+    <text x="20" y="135" fill="#fff" font-family="system-ui,sans-serif" font-size="24" font-weight="600">4 hours</text>
+    <text x="680" y="135" text-anchor="end" fill="#888" font-family="system-ui,sans-serif" font-size="16">Mid</text>
+    <rect x="0" y="180" width="700" height="70" rx="8" fill="#1a1525"/>
+    <rect x="0" y="180" width="87" height="70" rx="8" fill="url(#accent)" opacity="0.9"/>
+    <text x="20" y="225" fill="#fff" font-family="system-ui,sans-serif" font-size="24" font-weight="600">30 min</text>
+    <text x="680" y="225" text-anchor="end" fill="#ff3366" font-family="system-ui,sans-serif" font-size="16" font-weight="700">ENDGAME</text>
+  </g>
+  <text x="540" y="750" text-anchor="middle" fill="#aaa" font-family="system-ui,sans-serif" font-size="22">Every activation buys time.</text>
+  <text x="540" y="790" text-anchor="middle" fill="#aaa" font-family="system-ui,sans-serif" font-size="22">But the max keeps shrinking.</text>
+  <text x="540" y="890" text-anchor="middle" fill="#666" font-family="system-ui,sans-serif" font-size="16">3/5</text>
+</svg>

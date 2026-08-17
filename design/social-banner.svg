@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="FomoRush social banner">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0a0a0f"/>
+      <stop offset="50%" style="stop-color:#1a1025"/>
+      <stop offset="100%" style="stop-color:#0f1520"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#ff6b35"/>
+      <stop offset="100%" style="stop-color:#ff3366"/>
+    </linearGradient>
+    <linearGradient id="ton" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#0088cc"/>
+      <stop offset="100%" style="stop-color:#00aaff"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <!-- Grid pattern -->
+  <g opacity="0.06" stroke="#ffffff" stroke-width="1">
+    <line x1="0" y1="105" x2="1200" y2="105"/><line x1="0" y1="210" x2="1200" y2="210"/>
+    <line x1="0" y1="315" x2="1200" y2="315"/><line x1="0" y1="420" x2="1200" y2="420"/>
+    <line x1="0" y1="525" x2="1200" y2="525"/>
+    <line x1="200" y1="0" x2="200" y2="630"/><line x1="400" y1="0" x2="400" y2="630"/>
+    <line x1="600" y1="0" x2="600" y2="630"/><line x1="800" y1="0" x2="800" y2="630"/>
+    <line x1="1000" y1="0" x2="1000" y2="630"/>
+  </g>
+  <!-- Timer circle -->
+  <circle cx="950" cy="315" r="140" fill="none" stroke="#2a2035" stroke-width="8"/>
+  <circle cx="950" cy="315" r="140" fill="none" stroke="url(#accent)" stroke-width="8"
+          stroke-dasharray="659" stroke-dashoffset="165" transform="rotate(-90 950 315)" filter="url(#glow)"/>
+  <text x="950" y="305" text-anchor="middle" fill="#ffffff" font-family="system-ui,sans-serif" font-size="48" font-weight="700">0:47</text>
+  <text x="950" y="345" text-anchor="middle" fill="#888" font-family="system-ui,sans-serif" font-size="16">REMAINING</text>
+  <!-- Logo area -->
+  <text x="80" y="200" fill="url(#accent)" font-family="system-ui,sans-serif" font-size="72" font-weight="800">FomoRush</text>
+  <text x="80" y="260" fill="#cccccc" font-family="system-ui,sans-serif" font-size="28">Game Theory on TON</text>
+  <!-- Tagline -->
+  <text x="80" y="340" fill="#ffffff" font-family="system-ui,sans-serif" font-size="22">Activate keys. Grow the pot.</text>
+  <text x="80" y="375" fill="#ffffff" font-family="system-ui,sans-serif" font-size="22">Win 48% at round end.</text>
+  <!-- CTA -->
+  <rect x="80" y="420" width="280" height="52" rx="26" fill="url(#accent)"/>
+  <text x="220" y="452" text-anchor="middle" fill="#ffffff" font-family="system-ui,sans-serif" font-size="18" font-weight="600">t.me/fomorush_bot</text>
+  <!-- TON badge -->
+  <rect x="80" y="500" width="120" height="36" rx="18" fill="url(#ton)" opacity="0.9"/>
+  <text x="140" y="524" text-anchor="middle" fill="#ffffff" font-family="system-ui,sans-serif" font-size="14" font-weight="600">TON Chain</text>
+  <rect x="215" y="500" width="100" height="36" rx="18" fill="#2a2035" stroke="#444" stroke-width="1"/>
+  <text x="265" y="524" text-anchor="middle" fill="#aaa" font-family="system-ui,sans-serif" font-size="14">On-Chain</text>
+  <!-- Key icon -->
+  <g transform="translate(700,250)" opacity="0.9">
+    <circle cx="0" cy="0" r="50" fill="none" stroke="url(#accent)" stroke-width="3"/>
+    <text x="0" y="12" text-anchor="middle" fill="#ff6b35" font-family="system-ui,sans-serif" font-size="40">=</text>
+    <text x="0" y="80" text-anchor="middle" fill="#888" font-family="system-ui,sans-serif" font-size="14">+30 sec</text>
+  </g>
+  <!-- Pot display -->
+  <g transform="translate(700,420)">
+    <rect x="-80" y="-25" width="160" height="50" rx="8" fill="#1a1525" stroke="#333" stroke-width="1"/>
+    <text x="0" y="8" text-anchor="middle" fill="#ff6b35" font-family="system-ui,sans-serif" font-size="22" font-weight="700">POT ‘ 37%</text>
+  </g>
+</svg>
