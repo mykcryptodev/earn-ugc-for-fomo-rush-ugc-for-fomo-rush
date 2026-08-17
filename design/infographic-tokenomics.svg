@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1350" role="img" aria-label="FomoRush FRSH tokenomics infographic">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#0d0d14"/>
+      <stop offset="100%" style="stop-color:#101520"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#ff6b35"/>
+      <stop offset="100%" style="stop-color:#ff3366"/>
+    </linearGradient>
+    <linearGradient id="token" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0088cc"/>
+      <stop offset="100%" style="stop-color:#00ccaa"/>
+    </linearGradient>
+  </defs>
+  <rect width="1080" height="1350" fill="url(#bg)"/>
+  <!-- Header -->
+  <text x="540" y="80" text-anchor="middle" fill="url(#accent)" font-family="system-ui,sans-serif" font-size="42" font-weight="800">$FRSH TOKENOMICS</text>
+  <text x="540" y="120" text-anchor="middle" fill="#888" font-family="system-ui,sans-serif" font-size="18">50M supply · Hard-capped · TON dividends</text>
+  <!-- Token circle -->
+  <circle cx="540" cy="260" r="90" fill="url(#token)" opacity="0.15"/>
+  <circle cx="540" cy="260" r="70" fill="#1a1525" stroke="url(#token)" stroke-width="3"/>
+  <text x="540" y="255" text-anchor="middle" fill="url(#token)" font-family="system-ui,sans-serif" font-size="36" font-weight="800">FRSH</text>
+  <text x="540" y="285" text-anchor="middle" fill="#888" font-family="system-ui,sans-serif" font-size="14">50,000,000</text>
+  <!-- ICO Stages -->
+  <text x="540" y="400" text-anchor="middle" fill="#fff" font-family="system-ui,sans-serif" font-size="26" font-weight="700">ICO STAGES</text>
+  <g transform="translate(140,430)">
+    <rect x="0" y="0" width="170" height="120" rx="10" fill="#1a1525" stroke="#00ccaa" stroke-width="2"/>
+    <text x="85" y="35" text-anchor="middle" fill="#00ccaa" font-family="system-ui,sans-serif" font-size="14" font-weight="700">STAGE 1</text>
+    <text x="85" y="70" text-anchor="middle" fill="#fff" font-family="system-ui,sans-serif" font-size="24" font-weight="700">0.005</text>
+    <text x="85" y="95" text-anchor="middle" fill="#888" font-family="system-ui,sans-serif" font-size="12">TON per FRSH</text>
+    <rect x="190" y="0" width="170" height="120" rx="10" fill="#1a1525" stroke="#0088cc" stroke-width="2"/>
+    <text x="275" y="35" text-anchor="middle" fill="#0088cc" font-family="system-ui,sans-serif" font-size="14" font-weight="700">STAGE 2</text>
+    <text x="275" y="70" text-anchor="middle" fill="#fff" font-family="system-ui,sans-serif" font-size="24" font-weight="700">0.015</text>
+    <text x="275" y="95" text-anchor="middle" fill="#888" font-family="system-ui,sans-serif" font-size="12">3× Stage 1</text>
+    <rect x="380" y="0" width="170" height="120" rx="10" fill="#1a1525" stroke="#ff6b35" stroke-width="2"/>
+    <text x="465" y="35" text-anchor="middle" fill="#ff6b35" font-family="system-ui,sans-serif" font-size="14" font-weight="700">STAGE 3</text>
+    <text x="465" y="70" text-anchor="middle" fill="#fff" font-family="system-ui,sans-serif" font-size="24" font-weight="700">0.035</text>
+    <text x="465" y="95" text-anchor="middle" fill="#888" font-family="system-ui,sans-serif" font-size="12">7× Stage 1</text>
+    <rect x="570" y="0" width="170" height="120" rx="10" fill="#1a1525" stroke="#ff3366" stroke-width="2"/>
+    <text x="655" y="35" text-anchor="middle" fill="#ff3366" font-family="system-ui,sans-serif" font-size="14" font-weight="700">STAGE 4</text>
+    <text x="655" y="70" text-anchor="middle" fill="#fff" font-family="system-ui,sans-serif" font-size="24" font-weight="700">0.05</text>
+    <text x="655" y="95" text-anchor="middle" fill="#888" font-family="system-ui,sans-serif" font-size="12">10× Stage 1</text>
+  </g>
+  <!-- Supply breakdown -->
+  <text x="540" y="610" text-anchor="middle" fill="#fff" font-family="system-ui,sans-serif" font-size="26" font-weight="700">SUPPLY BREAKDOWN</text>
+  <g transform="translate(190,640)">
+    <rect x="0" y="0" width="520" height="40" rx="6" fill="#1a1525"/>
+    <rect x="0" y="0" width="499" height="40" rx="6" fill="url(#token)" opacity="0.8"/>
+    <text x="10" y="27" fill="#fff" font-family="system-ui,sans-serif" font-size="16" font-weight="600">Token Sale: 48M FRSH (96%)</text>
+    <rect x="0" y="55" width="520" height="40" rx="6" fill="#1a1525"/>
+    <rect x="0" y="55" width="21" height="40" rx="6" fill="#ff6b35" opacity="0.8"/>
+    <text x="10" y="82" fill="#fff" font-family="system-ui,sans-serif" font-size="16" font-weight="600">Promo &amp; Events: 2M FRSH (4%)</text>
+  </g>
+  <!-- Staking cycle -->
+  <text x="540" y="780" text-anchor="middle" fill="#fff" font-family="system-ui,sans-serif" font-size="26" font-weight="700">9-DAY STAKING CYCLE</text>
+  <g transform="translate(90,810)">
+    <rect x="0" y="0" width="220" height="100" rx="10" fill="#1a1525" stroke="#00ccaa" stroke-width="2"/>
+    <text x="110" y="40" text-anchor="middle" fill="#00ccaa" font-family="system-ui,sans-serif" font-size="16" font-weight="700">DEPOSIT</text>
+    <text x="110" y="65" text-anchor="middle" fill="#fff" font-family="system-ui,sans-serif" font-size="22" font-weight="600">2 Days</text>
+    <text x="110" y="88" text-anchor="middle" fill="#888" font-family="system-ui,sans-serif" font-size="12">Stake FRSH tokens</text>
+    <rect x="240" y="0" width="220" height="100" rx="10" fill="#1a1525" stroke="#0088cc" stroke-width="2"/>
+    <text x="350" y="40" text-anchor="middle" fill="#0088cc" font-family="system-ui,sans-serif" font-size="16" font-weight="700">LOCK</text>
+    <text x="350" y="65" text-anchor="middle" fill="#fff" font-family="system-ui,sans-serif" font-size="22" font-weight="600">5 Days</text>
+    <text x="350" y="88" text-anchor="middle" fill="#888" font-family="system-ui,sans-serif" font-size="12">Rewards accumulate</text>
+    <rect x="480" y="0" width="220" height="100" rx="10" fill="#1a1525" stroke="#ff6b35" stroke-width="2"/>
+    <text x="590" y="40" text-anchor="middle" fill="#ff6b35" font-family="system-ui,sans-serif" font-size="16" font-weight="700">WITHDRAW</text>
+    <text x="590" y="65" text-anchor="middle" fill="#fff" font-family="system-ui,sans-serif" font-size="22" font-weight="600">2 Days</text>
+    <text x="590" y="88" text-anchor="middle" fill="#888" font-family="system-ui,sans-serif" font-size="12">Claim TON dividends</text>
+  </g>
+  <!-- Revenue sources -->
+  <text x="540" y="970" text-anchor="middle" fill="#fff" font-family="system-ui,sans-serif" font-size="26" font-weight="700">STAKING REVENUE SOURCES</text>
+  <g transform="translate(190,1000)">
+    <rect x="0" y="0" width="340" height="90" rx="10" fill="#1a1525" stroke="#333"/>
+    <text x="170" y="40" text-anchor="middle" fill="#ff6b35" font-family="system-ui,sans-serif" font-size="32" font-weight="700">6%</text>
+    <text x="170" y="70" text-anchor="middle" fill="#aaa" font-family="system-ui,sans-serif" font-size="14">of every key activation</text>
+    <rect x="360" y="0" width="340" height="90" rx="10" fill="#1a1525" stroke="#333"/>
+    <text x="530" y="40" text-anchor="middle" fill="#ff3366" font-family="system-ui,sans-serif" font-size="32" font-weight="700">10%</text>
+    <text x="530" y="70" text-anchor="middle" fill="#aaa" font-family="system-ui,sans-serif" font-size="14">of round-end prize pools</text>
+  </g>
+  <!-- Security badges -->
+  <g transform="translate(140,1140)">
+    <rect x="0" y="0" width="230" height="50" rx="25" fill="#1a1525" stroke="#444"/>
+    <text x="115" y="32" text-anchor="middle" fill="#aaa" font-family="system-ui,sans-serif" font-size="14"> Hard Cap Enforced</text>
+    <rect x="250" y="0" width="230" height="50" rx="25" fill="#1a1525" stroke="#444"/>
+    <text x="365" y="32" text-anchor="middle" fill="#aaa" font-family="system-ui,sans-serif" font-size="14"> Price Floor Protection</text>
+    <rect x="500" y="0" width="230" height="50" rx="25" fill="#1a1525" stroke="#444"/>
+    <text x="615" y="32" text-anchor="middle" fill="#aaa" font-family="system-ui,sans-serif" font-size="14"> No Team Allocation</text>
+  </g>
+  <!-- Footer -->
+  <rect x="290" y="1240" width="500" height="50" rx="25" fill="url(#accent)"/>
+  <text x="540" y="1273" text-anchor="middle" fill="#fff" font-family="system-ui,sans-serif" font-size="18" font-weight="600">Stake FRSH · Earn TON · fomorush.io</text>
+</svg>

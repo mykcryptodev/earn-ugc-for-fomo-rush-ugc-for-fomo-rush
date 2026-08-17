@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1350" role="img" aria-label="FomoRush game mechanics infographic">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#0d0d14"/>
+      <stop offset="100%" style="stop-color:#15101f"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#ff6b35"/>
+      <stop offset="100%" style="stop-color:#ff3366"/>
+    </linearGradient>
+  </defs>
+  <rect width="1080" height="1350" fill="url(#bg)"/>
+  <!-- Header -->
+  <text x="540" y="80" text-anchor="middle" fill="url(#accent)" font-family="system-ui,sans-serif" font-size="42" font-weight="800">HOW FOMORUSH WORKS</text>
+  <text x="540" y="120" text-anchor="middle" fill="#888" font-family="system-ui,sans-serif" font-size="18">Every key activation splits value on-chain</text>
+  <!-- Central key activation -->
+  <circle cx="540" cy="280" r="70" fill="#1a1525" stroke="url(#accent)" stroke-width="3"/>
+  <text x="540" y="275" text-anchor="middle" font-size="50">=</text>
+  <text x="540" y="310" text-anchor="middle" fill="#fff" font-family="system-ui,sans-serif" font-size="14" font-weight="600">KEY ACTIVATION</text>
+  <text x="540" y="330" text-anchor="middle" fill="#888" font-family="system-ui,sans-serif" font-size="12">+30 seconds to timer</text>
+  <!-- Distribution bars -->
+  <g transform="translate(140,400)">
+    <!-- Dividends 43% -->
+    <rect x="0" y="0" width="800" height="80" rx="8" fill="#1a1525"/>
+    <rect x="0" y="0" width="344" height="80" rx="8" fill="#ff6b35" opacity="0.9"/>
+    <text x="20" y="35" fill="#fff" font-family="system-ui,sans-serif" font-size="22" font-weight="700">43%</text>
+    <text x="20" y="60" fill="#ccc" font-family="system-ui,sans-serif" font-size="14">Dividends ’ Key Holders</text>
+    <text x="780" y="48" text-anchor="end" fill="#888" font-family="system-ui,sans-serif" font-size="13">Capped at 2x spend</text>
+    <!-- Prize Pool 37% -->
+    <rect x="0" y="100" width="800" height="80" rx="8" fill="#1a1525"/>
+    <rect x="0" y="100" width="296" height="80" rx="8" fill="#ff3366" opacity="0.9"/>
+    <text x="20" y="135" fill="#fff" font-family="system-ui,sans-serif" font-size="22" font-weight="700">37%</text>
+    <text x="20" y="160" fill="#ccc" font-family="system-ui,sans-serif" font-size="14">Prize Pool ’ Round Pot</text>
+    <text x="780" y="148" text-anchor="end" fill="#888" font-family="system-ui,sans-serif" font-size="13">Last activator gets 48%</text>
+    <!-- Referral 10% -->
+    <rect x="0" y="200" width="800" height="80" rx="8" fill="#1a1525"/>
+    <rect x="0" y="200" width="80" height="80" rx="8" fill="#0088cc" opacity="0.9"/>
+    <text x="20" y="235" fill="#fff" font-family="system-ui,sans-serif" font-size="22" font-weight="700">10%</text>
+    <text x="20" y="260" fill="#ccc" font-family="system-ui,sans-serif" font-size="14">Referrals ’ Inviter (or Jackpot)</text>
+    <!-- Staking 6% -->
+    <rect x="0" y="300" width="800" height="80" rx="8" fill="#1a1525"/>
+    <rect x="0" y="300" width="48" height="80" rx="8" fill="#00aa88" opacity="0.9"/>
+    <text x="20" y="335" fill="#fff" font-family="system-ui,sans-serif" font-size="22" font-weight="700">6%</text>
+    <text x="20" y="360" fill="#ccc" font-family="system-ui,sans-serif" font-size="14">Staking Pool ’ FRSH Holders</text>
+    <!-- Other 4% -->
+    <rect x="0" y="400" width="800" height="80" rx="8" fill="#1a1525"/>
+    <rect x="0" y="400" width="32" height="80" rx="8" fill="#666" opacity="0.9"/>
+    <text x="20" y="435" fill="#fff" font-family="system-ui,sans-serif" font-size="22" font-weight="700">4%</text>
+    <text x="20" y="460" fill="#ccc" font-family="system-ui,sans-serif" font-size="14">Community (2%) · Next Round (1%) · Jackpot (1%)</text>
+  </g>
+  <!-- Timer section -->
+  <text x="540" y="580" text-anchor="middle" fill="url(#accent)" font-family="system-ui,sans-serif" font-size="28" font-weight="700">THE SHRINKING TIMER</text>
+  <g transform="translate(140,620)">
+    <rect x="0" y="0" width="180" height="100" rx="12" fill="#1a1525" stroke="#333"/>
+    <text x="90" y="45" text-anchor="middle" fill="#fff" font-family="system-ui,sans-serif" font-size="28" font-weight="700">24h</text>
+    <text x="90" y="75" text-anchor="middle" fill="#888" font-family="system-ui,sans-serif" font-size="13">Round Start</text>
+    <text x="210" y="55" fill="#555" font-size="24">’</text>
+    <rect x="240" y="0" width="180" height="100" rx="12" fill="#1a1525" stroke="#333"/>
+    <text x="330" y="45" text-anchor="middle" fill="#fff" font-family="system-ui,sans-serif" font-size="28" font-weight="700">4h</text>
+    <text x="330" y="75" text-anchor="middle" fill="#888" font-family="system-ui,sans-serif" font-size="13">Mid Round</text>
+    <text x="450" y="55" fill="#555" font-size="24">’</text>
+    <rect x="480" y="0" width="180" height="100" rx="12" fill="#1a1525" stroke="url(#accent)" stroke-width="2"/>
+    <text x="570" y="45" text-anchor="middle" fill="url(#accent)" font-family="system-ui,sans-serif" font-size="28" font-weight="700">30m</text>
+    <text x="570" y="75" text-anchor="middle" fill="#888" font-family="system-ui,sans-serif" font-size="13">Endgame</text>
+    <text x="690" y="55" fill="#555" font-size="24">’</text>
+    <rect x="720" y="0" width="80" height="100" rx="12" fill="#ff3366" opacity="0.2" stroke="#ff3366"/>
+    <text x="760" y="55" text-anchor="middle" fill="#ff3366" font-family="system-ui,sans-serif" font-size="20" font-weight="700">48%</text>
+    <text x="760" y="80" text-anchor="middle" fill="#888" font-family="system-ui,sans-serif" font-size="11">WINNER</text>
+  </g>
+  <!-- Round stages -->
+  <text x="540" y="790" text-anchor="middle" fill="url(#accent)" font-family="system-ui,sans-serif" font-size="28" font-weight="700">THREE STAGES</text>
+  <g transform="translate(80,820)">
+    <rect x="0" y="0" width="300" height="180" rx="12" fill="#1a1525" stroke="#ff6b35" stroke-width="2"/>
+    <text x="150" y="40" text-anchor="middle" fill="#ff6b35" font-family="system-ui,sans-serif" font-size="16" font-weight="700">STAGE 1</text>
+    <text x="150" y="70" text-anchor="middle" fill="#fff" font-family="system-ui,sans-serif" font-size="20" font-weight="600">Active Play</text>
+    <text x="150" y="105" text-anchor="middle" fill="#aaa" font-family="system-ui,sans-serif" font-size="14">Activate keys</text>
+    <text x="150" y="130" text-anchor="middle" fill="#aaa" font-family="system-ui,sans-serif" font-size="14">Earn dividends</text>
+    <text x="150" y="155" text-anchor="middle" fill="#aaa" font-family="system-ui,sans-serif" font-size="14">Chase jackpot</text>
+    <rect x="320" y="0" width="300" height="180" rx="12" fill="#1a1525" stroke="#0088cc" stroke-width="2"/>
+    <text x="470" y="40" text-anchor="middle" fill="#0088cc" font-family="system-ui,sans-serif" font-size="16" font-weight="700">STAGE 2</text>
+    <text x="470" y="70" text-anchor="middle" fill="#fff" font-family="system-ui,sans-serif" font-size="20" font-weight="600">Registration</text>
+    <text x="470" y="105" text-anchor="middle" fill="#aaa" font-family="system-ui,sans-serif" font-size="14">2 days</text>
+    <text x="470" y="130" text-anchor="middle" fill="#aaa" font-family="system-ui,sans-serif" font-size="14">Register keys for</text>
+    <text x="470" y="155" text-anchor="middle" fill="#aaa" font-family="system-ui,sans-serif" font-size="14">Stage 3 rewards</text>
+    <rect x="640" y="0" width="300" height="180" rx="12" fill="#1a1525" stroke="#00aa88" stroke-width="2"/>
+    <text x="790" y="40" text-anchor="middle" fill="#00aa88" font-family="system-ui,sans-serif" font-size="16" font-weight="700">STAGE 3</text>
+    <text x="790" y="70" text-anchor="middle" fill="#fff" font-family="system-ui,sans-serif" font-size="20" font-weight="600">Distribution</text>
+    <text x="790" y="105" text-anchor="middle" fill="#aaa" font-family="system-ui,sans-serif" font-size="14">1 day</text>
+    <text x="790" y="130" text-anchor="middle" fill="#aaa" font-family="system-ui,sans-serif" font-size="14">22.5% pot to</text>
+    <text x="790" y="155" text-anchor="middle" fill="#aaa" font-family="system-ui,sans-serif" font-size="14">registered holders</text>
+  </g>
+  <!-- Footer -->
+  <rect x="290" y="1060" width="500" height="50" rx="25" fill="url(#accent)"/>
+  <text x="540" y="1093" text-anchor="middle" fill="#fff" font-family="system-ui,sans-serif" font-size="18" font-weight="600">Play: t.me/fomorush_bot</text>
+  <text x="540" y="1150" text-anchor="middle" fill="#555" font-family="system-ui,sans-serif" font-size="14">fomorush.io · Fully on-chain · TON Blockchain</text>
+</svg>
